@@ -1,6 +1,6 @@
-# RAC-RS v0.7.0 · ラチェット＆クランク
+# RAC-RS v0.7.1 · ラチェット＆クランク
 
-[English](https://github.com/AsobiCodes/rac-rs) · [最新版のダウンロード](https://github.com/AsobiCodes/rac-rs-jp/releases/download/v0.7.0/rac-rs-0.7.0.zip) · [更新履歴](CHANGELOG.md)
+[English](https://github.com/AsobiCodes/rac-rs) · [最新版のダウンロード](https://github.com/AsobiCodes/rac-rs-jp/releases/download/v0.7.1/rac-rs-0.7.1.zip) · [更新履歴](CHANGELOG.md)
 
 『ラチェット＆クランク』の非公式PC移植プロジェクトです。ゲーム本体のデータやディスクイメージは含まれていません。ご自身で所有するPS2ディスクから作成したISOファイルが必要です。
 
